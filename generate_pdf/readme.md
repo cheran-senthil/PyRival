@@ -18,5 +18,5 @@ This TRD is designed primarily for **Python** competitors, while also providing 
 ## How to add your own code
 
 1. Drop your file inside the `custom/` folder.
-2. Include it in `\customfile{myfile.py}`. Supported formats are .py, .cpp, .txt, .md, and .vimrc.
+2. Add `\customfile{myfile.py}` to `main.tex`. Supported file endings are .py, .cpp, .txt, .md, and .vimrc.
 3. Compile the PDF and verify that the total page count is 25 pages or fewer. 
